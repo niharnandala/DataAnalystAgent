@@ -1,0 +1,33 @@
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  h1, h2, h3, h4 {
+    color: #90caf9;
+  }
+  
+  .stApp {
+    background-color: #121212;
+  }
+  
+  .stButton > button {
+    background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #333;
+    padding: 0.6em 1.2em;
+    border-radius: 8px;
+    transition: 0.3s ease;
+  }
+  
+  .stButton > button:hover {
+    background-color: #333;
+    color: #90caf9;
+  }
+  
+  .css-1rs6os.edgvbvh3 {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+  }
+  
